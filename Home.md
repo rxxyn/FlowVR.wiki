@@ -1,3 +1,3 @@
-Welcome to the FlowVR wiki!
+# Welcome to the FlowVR wiki!
 
-Here you can explore the wrapper, and other things alike.
+## Here you can explore how to use the wrapper, and other things alike.
