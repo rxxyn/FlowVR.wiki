@@ -6,7 +6,7 @@ No other version is ensured to work, and using other versions could cause error.
 **All fields have Tooltips. This means you can hover over any of the fields if you are feeling confused or helpless.**
 ![image](https://github.com/user-attachments/assets/ef18f1e1-228e-4564-a380-9da0b80e32d3)
  <br/> 
-**All scripts also have HelpUrls assigned. Click the question mark on the top of the script to navigate to the section for it. **
+**All scripts also have HelpUrls assigned. Click the question mark on the top of the script to navigate to the section for it.**
 ![image](https://github.com/user-attachments/assets/04bf913b-59bd-4579-af90-70c9ec187d12)<br />
 
 **Help is also available in the [FlowVR Discord Server.](https://discord.gg/g6xQ5SyCBN)**
