@@ -28,4 +28,5 @@ The cosmetic must be set up first in the Cosmetics struct located in the FlowVRP
 FlowVRPlayer.SetCosmetic(string cosmetic, bool choice);
 ```
 ![image](https://github.com/user-attachments/assets/191cc4fe-3011-4014-a1c1-f127426fe5e5)
+Cosmetics will automatically sync for late joiners.
 
