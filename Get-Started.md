@@ -9,6 +9,8 @@ All fields have Tooltips. This means you can hover over any of the fields if you
 All scripts also have HelpUrls assigned. Click the question mark on the top of the script to navigate to the section for it. 
 ![image](https://github.com/user-attachments/assets/04bf913b-59bd-4579-af90-70c9ec187d12)<br /><br /><br /><br />
 
+Help is also available in the [FlowVR Discord Server.](https://discord.gg/g6xQ5SyCBN)
+
 ## Start by importing the latest .zip in [Releases](https://github.com/rxxyn/FlowVR/releases) and import it into your project.
 
 Make sure your project contains **NO** Photon SDKs. The .zip you will import contains Photon Fusion and Photon Voice already for easy use.<br/>
