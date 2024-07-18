@@ -4,7 +4,7 @@
 ### Usernames
 Sets a username and displays it over the network. <br />
 ```cs
-FlowVRPlayer.SetUsername(string username);
+FlowVRPlayer.Instance.SetUsername(string username);
 ```
 The Player's username is stored in `PlayerPrefs.GetString("Username")` unless configured otherwise.
 
@@ -13,7 +13,7 @@ The Player's username is stored in `PlayerPrefs.GetString("Username")` unless co
 ### Colors
 Sets a color and displays it over the network. <br />
 ```cs
-FlowVRPlayer.SetColor(Color color);
+FlowVRPlayer.Instance.SetColor(Color color);
 ```
 The Player's color is stored in `PlayerPrefs.GetString("Color")` unless configured otherwise.
 
@@ -24,7 +24,7 @@ Enables or disables a cosmetic, depending on the parameters provided, and displa
 The cosmetic must be set up first in the Cosmetics struct located in the FlowVRPlayer prefab, or you will experience errors, and it will not work. <br />
 `cosmetic` must be the same name as the GameObject set on the Cosmetic item struct.
 ```cs
-FlowVRPlayer.SetCosmetic(string cosmetic, bool choice);
+FlowVRPlayer.Instance.SetCosmetic(string cosmetic, bool choice);
 ```
 Each cosmetic that is set will create a entry in PlayerPrefs. <br />
 ![image](https://github.com/user-attachments/assets/191cc4fe-3011-4014-a1c1-f127426fe5e5)<br />
