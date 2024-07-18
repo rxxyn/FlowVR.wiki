@@ -31,7 +31,7 @@ To retrieve the `App Id Fusion` and `App Id Voice` values, navigate to your [Pho
 
 ![image](https://github.com/user-attachments/assets/18ab1aa5-99ad-4558-9c95-aaefa0dff8b3)
 
-Assign values to `App Id Fusion`, `App Id Voice`, and `Fixed Region`<br/>
+Copy the App Ids from the Photon Dashboard, and assign values to `App Id Fusion`, `App Id Voice`, and `Fixed Region`<br/>
 .![image](https://github.com/user-attachments/assets/6c6b4833-1437-43e6-9e29-c41bf7332e32)<br/><br/>
 A list of regions for Fusion 2 can be found [here.](https://doc.photonengine.com/fusion/current/manual/connection-and-matchmaking/regions) <br/><br/>
 
