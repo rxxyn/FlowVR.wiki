@@ -31,9 +31,9 @@ To retrieve the `App Id Fusion` and `App Id Voice` values, navigate to your [Pho
 
 Assign values to `App Id Fusion`, `App Id Voice`, and `Fixed Region`<br/>
 .![image](https://github.com/user-attachments/assets/6c6b4833-1437-43e6-9e29-c41bf7332e32)<br/><br/>
-A list of regions for Fusion 2 can be found [here.](https://doc.photonengine.com/fusion/current/manual/connection-and-matchmaking/regions)
+A list of regions for Fusion 2 can be found [here.](https://doc.photonengine.com/fusion/current/manual/connection-and-matchmaking/regions) <br/><br/>
 
-FlowVR is now ready to connect to your Photon apps.
+### FlowVR is now ready to connect to your Photon apps.
 
 <br/>
 
@@ -41,13 +41,13 @@ Assign the Head, Left Hand, and Right Hand fields to GameObjects in your scene. 
 ![image](https://github.com/user-attachments/assets/8988cc4a-6494-474e-a327-25f7df81919e) <br/>
 <br/>
 
-You can change these values, but it's probably better to keep them as they are. <br/>
+**You can change these values, but it's probably better to keep them as they are. <br/>**
 ![image](https://github.com/user-attachments/assets/fbf81af3-1cb5-41ff-8225-9c0f47c33157) <br/>
 `Default Color` is the color the Player will default to if they don't have one saved, or ran into a error configuring theirs.<br/>
 `Default Name` is the string that will be built off to construct a username with if the Player doesn't have one saved, or ran into a error configuring theirs.<br/>
 `Max Player Count` is the amount of people that can connect to a single room. <br/>
 `Default Queue` is the queue the Player will join if there was a error when passing a custom queue to `JoinRandomRoom()` or `JoinPrivateRoom()` <br/><br/>
 
-You should not switch the values of `Runner and Voice` and `Player Prefab`, unless you know what your doing. <br/>
+**You should not switch the values of `Runner and Voice` and `Player Prefab`, unless you know what your doing. <br/>**
 ![image](https://github.com/user-attachments/assets/575c8219-d71b-4ed4-9b4f-dd892bdcb2e0)<br/>
 `Connect On Awake` decides if the game will automatically put the player into a lobby or not when the game starts.
