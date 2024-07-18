@@ -29,4 +29,5 @@ FlowVRPlayer.SetCosmetic(string cosmetic, bool choice);
 Each cosmetic that is set will create a entry in PlayerPrefs. <br />
 ![image](https://github.com/user-attachments/assets/191cc4fe-3011-4014-a1c1-f127426fe5e5)<br />
 Cosmetics will automatically sync for late joiners.
+FlowVR stops syncing cosmetics over the network after 10 are enabled on a player.
 
