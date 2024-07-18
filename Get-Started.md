@@ -53,3 +53,11 @@ Assign the Head, Left Hand, and Right Hand fields to GameObjects in your scene. 
 **You should not switch the values of `Runner and Voice` and `Player Prefab`, unless you know what your doing. <br/>**
 ![image](https://github.com/user-attachments/assets/575c8219-d71b-4ed4-9b4f-dd892bdcb2e0)<br/>
 `Connect On Awake` decides if the game will automatically put the player into a lobby or not when the game starts.
+
+## Your FlowVR Manager is now ready!
+The wiki contains other sections about how to customize your player, how data is saved, and how to join rooms.
+#### [Player Customization](https://github.com/rxxyn/FlowVR/wiki/Player-Customization) <br/>
+#### [Player Data Saving](https://github.com/rxxyn/FlowVR/wiki/Player-Data-Saving)
+#### [Rooms](https://github.com/rxxyn/FlowVR/wiki/Rooms)
+#### [Scenes](https://github.com/rxxyn/FlowVR/wiki/Scenes)
+#### [Authentication](https://github.com/rxxyn/FlowVR/wiki/Authentication)
