@@ -1,5 +1,6 @@
 # Rooms
-### To access rooms, use the **FlowVRManager** class.
+### To access rooms, use the **FlowVRManager** class.<br/>
+You are not able to join rooms with player's on previous versions.
 
 <br />
 
