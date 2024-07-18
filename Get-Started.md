@@ -39,7 +39,7 @@ A list of regions for Fusion 2 can be found [here.](https://doc.photonengine.com
 
 <br/>
 
-Assign the Head, Left Hand, and Right Hand fields to GameObjects in your scene. This can be objects on a rig, static objects, or anything you want. <br/>
+Assign the Head, Left Hand, and Right Hand fields to GameObjects in your scene. This can be objects on a rig, static objects, or anything you want. The head and hands on the network player will follow the positions and rotations of these fields.<br/>
 ![image](https://github.com/user-attachments/assets/8988cc4a-6494-474e-a327-25f7df81919e) <br/>
 <br/>
 
