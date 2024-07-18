@@ -2,5 +2,5 @@
 
 ## Here you can explore how to use the wrapper, and other things alike.
 
-[Player Customization](https://github.com/rxxyn/FlowVR/wiki/Player-Customization)
-[Rooms](https://github.com/rxxyn/FlowVR/wiki/Rooms)
+### [Player Customization](https://github.com/rxxyn/FlowVR/wiki/Player-Customization) <br/>
+### [Rooms](https://github.com/rxxyn/FlowVR/wiki/Rooms)
