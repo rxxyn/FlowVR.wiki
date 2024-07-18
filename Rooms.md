@@ -3,13 +3,6 @@
 
 <br />
 
-Access the FlowVR namespace.
-```cs
-using FlowVR;
-```
-
-<br />
-
 ### Joining a random room
 Joins a random room with the queue provided. <br />
 If `queue` is left null, it will default to `FlowVRManager.Manager.DefaultQueue`
