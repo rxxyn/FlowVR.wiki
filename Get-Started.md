@@ -55,7 +55,9 @@ Assign the Head, Left Hand, and Right Hand fields to GameObjects in your scene. 
 `Connect On Awake` decides if the game will automatically put the player into a lobby or not when the game starts.
 
 ## Your FlowVR Manager is now ready!
-The wiki contains other sections about how to customize your player, how data is saved, and how to join rooms.
+The wiki contains other sections about how to customize your player, how data is saved, and how to join rooms.<br/>
+To view a sample scene of FlowVR and how to use it, navigate to FlowVR > Sample > FlowVR Sample,
+
 #### [Player Customization](https://github.com/rxxyn/FlowVR/wiki/Player-Customization) <br/>
 #### [Player Data Saving](https://github.com/rxxyn/FlowVR/wiki/Player-Data-Saving)
 #### [Rooms](https://github.com/rxxyn/FlowVR/wiki/Rooms)
