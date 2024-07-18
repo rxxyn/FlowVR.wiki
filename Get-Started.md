@@ -31,6 +31,7 @@ To retrieve the `App Id Fusion` and `App Id Voice` values, navigate to your [Pho
 
 Assign values to `App Id Fusion`, `App Id Voice`, and `Fixed Region`<br/>
 .![image](https://github.com/user-attachments/assets/6c6b4833-1437-43e6-9e29-c41bf7332e32)<br/><br/>
+A list of regions for Fusion 2 can be found [here.](https://doc.photonengine.com/fusion/current/manual/connection-and-matchmaking/regions)
 
 FlowVR is now ready to connect to your Photon apps.
 
