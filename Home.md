@@ -2,5 +2,12 @@
 
 ## Here you can explore how to use the wrapper, and other things alike.
 
+Access the FlowVR namespace.
+```cs
+using FlowVR;
+```
+
 ### [Player Customization](https://github.com/rxxyn/FlowVR/wiki/Player-Customization) <br/>
+### [Player Data Saving](https://github.com/rxxyn/FlowVR/wiki/Player-Data-Saving)
 ### [Rooms](https://github.com/rxxyn/FlowVR/wiki/Rooms)
+### [Scenes](https://github.com/rxxyn/FlowVR/wiki/Scenes)
