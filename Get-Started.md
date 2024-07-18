@@ -20,7 +20,22 @@ Drop the `FlowVRManager.prefab` into your scene <br/>
 <br/>
 This is the FlowVRManager. <br/>
 ![image](https://github.com/user-attachments/assets/956b58e0-08a7-446d-9a1a-dbb87ef432eb) <br/>
-Here you can modify the settings of the Player, Rooms, and Connecting. <br/> <br/>
+Here you can modify the settings of the Player, Rooms, and Connecting. <br/> <br/><br/>
+
+To allow FlowVR to make connections with Photon, click the `Navigate to Photon Settings` button as shown below.
+![image](https://github.com/user-attachments/assets/2a3868ec-65a2-4f88-8274-879283cb406d)<br/><br/><br/>
+
+To retrieve the `App Id Fusion` and `App Id Voice` values, navigate to your [Photon Dashboard](https://dashboard.photonengine.com) and create a Photon Fusion 2 and Photon Voice app.
+
+![image](https://github.com/user-attachments/assets/18ab1aa5-99ad-4558-9c95-aaefa0dff8b3)
+
+Assign values to `App Id Fusion`, `App Id Voice`, and `Fixed Region`<br/>
+.![image](https://github.com/user-attachments/assets/6c6b4833-1437-43e6-9e29-c41bf7332e32)<br/><br/>
+
+FlowVR is now ready to connect to your Photon apps.
+
+<br/>
+
 Assign the Head, Left Hand, and Right Hand fields to GameObjects in your scene. This can be objects on a rig, static objects, or anything you want. <br/>
 ![image](https://github.com/user-attachments/assets/8988cc4a-6494-474e-a327-25f7df81919e) <br/>
 <br/>
