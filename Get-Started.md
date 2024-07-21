@@ -1,5 +1,6 @@
 # Get Started
 ### Welcome to FlowVR. <br/>
+### (FlowVR only supports Shared Mode.)
 The recommended Unity version is [2021.3.28](https://unity.com/releases/editor/whats-new/2021.3.28#notes). <br />
 No other version is ensured to work, and using other versions could cause error.<br />
 
