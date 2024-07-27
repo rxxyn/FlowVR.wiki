@@ -59,8 +59,9 @@ Assign the Head, Left Hand, and Right Hand fields to GameObjects in your scene. 
 The wiki contains other sections about how to customize your player, how data is saved, and how to join rooms.<br/>
 To view a sample scene of FlowVR and how to use it, navigate to FlowVR > Sample > FlowVR Sample,
 
-#### [Player Customization](https://github.com/rxxyn/FlowVR/wiki/Player-Customization) <br/>
-#### [Player Data Saving](https://github.com/rxxyn/FlowVR/wiki/Player-Data-Saving)
-#### [Rooms](https://github.com/rxxyn/FlowVR/wiki/Rooms)
-#### [Scenes](https://github.com/rxxyn/FlowVR/wiki/Scenes)
-#### [Authentication](https://github.com/rxxyn/FlowVR/wiki/Authentication)
+### [Player Customization](https://github.com/rxxyn/FlowVR/wiki/Player-Customization) <br/>
+### [Player Movement and Synchronization](https://github.com/rxxyn/FlowVR/wiki/Player-Movement-and-Synchronization)<br/>
+### [Player Data Saving](https://github.com/rxxyn/FlowVR/wiki/Player-Data-Saving)
+### [Rooms](https://github.com/rxxyn/FlowVR/wiki/Rooms)
+### [Scenes](https://github.com/rxxyn/FlowVR/wiki/Scenes)
+### [Authentication](https://github.com/rxxyn/FlowVR/wiki/Authentication)
