@@ -6,5 +6,5 @@ It is standard practice in multiplayer games to not allow the local player to se
 
 ## How to fix snappy or incorrect movements
 If you have a rig on your networked player prefab, make sure all rotation and position fields on it are set to `0, 0, 0` for it to follow the correct space. <br/>
-If you are having snappy movements, navigate to all `NetworkTransform`'s on the networked player prefab and disable the `Disable Shared Mode Interpolation` boolean, to turn on interpolation. <br/>
+If you are having snappy movements, navigate to all `NetworkTransform`'s on the networked player prefab and disable the `Disable Shared Mode Interpolation` boolean, to turn on interpolation. <br/><br/>
 ![image](https://github.com/user-attachments/assets/aa001b66-9423-4855-a8f9-1b4e23506dea)
