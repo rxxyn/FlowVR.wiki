@@ -1,5 +1,5 @@
 # Player Movement and Synchronization
-FlowVR automatically turns off interpolation for your network player. This is due to FlowVR assuming that you will check the `Disable Local Player` boolean on the network player. <br/><br/>
+FlowVR automatically turns off interpolation for your network player. This is due to FlowVR assuming that you will check the `Hide Local Player` boolean on the network player. <br/><br/>
 ![image](https://github.com/user-attachments/assets/9e717890-d3f4-4303-b142-907b08665b9a)
 
 It is standard practice in multiplayer games to not allow the local player to see their network player. This is due to input delay, lag, etc.
